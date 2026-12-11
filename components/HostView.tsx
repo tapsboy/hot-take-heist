@@ -83,7 +83,7 @@ export default function HostView({
       <header className="flex items-center justify-between gap-6">
         <div>
           <h1 className="text-3xl font-black tracking-tight">
-            Who Tweeted This? <span className="text-emerald-400">— AI Builder Arena</span>
+            Hot Take Heist <span className="text-emerald-400">— AI Builder Arena</span>
           </h1>
           <p className="mt-1 flex items-center gap-2 text-sm text-zinc-500">
             <ConnectionDot connected={connected} />

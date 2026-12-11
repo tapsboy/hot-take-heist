@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Who Tweeted This? — AI Builder Arena",
+  title: "Hot Take Heist — AI Builder Arena",
   description: "A live multiplayer trivia game: guess which AI leader wrote the post.",
 };
 

@@ -1,4 +1,4 @@
-# Who Tweeted This? — AI Builder Arena
+# Hot Take Heist — AI Builder Arena
 
 A live multiplayer trivia game for a room full of builders. A projector shows a
 real post from an AI leader; everyone guesses the author on their phone. Faster

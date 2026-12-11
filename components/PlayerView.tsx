@@ -54,7 +54,7 @@ export default function PlayerView({ onHostRequest }: { onHostRequest: () => voi
       <main className="flex min-h-dvh flex-col items-center justify-center gap-8 bg-zinc-950 px-6 text-center text-zinc-100">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-emerald-400">AI Builder Arena</p>
-          <h1 className="mt-3 text-5xl font-black leading-tight">Who Tweeted This?</h1>
+          <h1 className="mt-3 text-5xl font-black leading-tight">Hot Take Heist</h1>
           <p className="mt-4 text-lg text-zinc-400">
             Read the post. Guess which AI leader wrote it. Faster answers score more.
           </p>
