@@ -25,7 +25,7 @@ export default function HostView({
   joinUrl: string;
   onExit: (reason?: string) => void;
 }) {
-  const { game, players, roundGuesses, onlinePlayers, connected, announcePhase, refetchGame } =
+  const { game, players, roundGuesses, onlinePlayers, connected, lockedIn, announcePhase, refetchGame } =
     useArena({ role: "host" });
   const serverNow = useServerClock(100);
   const [busy, setBusy] = useState(false);
@@ -59,7 +59,6 @@ export default function HostView({
   const round = game?.round_number ?? 0;
   const maxRounds = game?.max_rounds ?? 5;
   const remaining = game ? secondsLeft(game.round_started_at, game.duration_sec, serverNow) : 0;
-  const lockedIn = game?.locked_in_count ?? 0;
   const everyoneIn = onlinePlayers.length > 0 && lockedIn >= onlinePlayers.length;
   const shouldAutoReveal = status === "question" && (remaining <= 0 || everyoneIn);
 

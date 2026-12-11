@@ -14,7 +14,6 @@ export type GameState = {
   revealed_post: RevealedPost | null;
   round_started_at: string | null;
   duration_sec: number;
-  locked_in_count: number;
   updated_at: string;
 };
 
@@ -42,8 +41,13 @@ export type SoloQuestion = { postId: string; text: string; options: Option[] };
 export type SoloAnswer = { correct: boolean; revealed: RevealedPost };
 
 export const GAME_COLUMNS =
-  "id,status,round_number,max_rounds,post_text,options,revealed_post,round_started_at,duration_sec,locked_in_count,updated_at";
+  "id,status,round_number,max_rounds,post_text,options,revealed_post,round_started_at,duration_sec,updated_at";
 
 export const PLAYER_COLUMNS = "id,username,score,streak";
 
 export const GUESS_COLUMNS = "id,round_number,player_id,chosen_handle,is_correct,points_earned";
+
+/** Live lock-in count for the open round. Only the host subscribes to it. */
+export type RoundProgress = { round_number: number; locked_in_count: number };
+
+export const PROGRESS_COLUMNS = "round_number,locked_in_count";
